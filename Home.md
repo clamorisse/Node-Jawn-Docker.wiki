@@ -1,6 +1,6 @@
 # Welcome to the Node-Jawn-Docker wiki!
 
-The basic idea to create a docker container for the project [Jawn](https://github.com/CfABrigadePhiladelphia/jawn)is to maintain a reliable and reproducible environment to work the code contributions of all members.
+The basic idea to create a docker container for the project [Jawn](https://github.com/CfABrigadePhiladelphia/jawn) is to maintain a reliable and reproducible environment to work the code contributions of all members.
 
 ## How to run a docker container in your personal computer?
 
@@ -13,4 +13,10 @@ If you want, you can play around creating other fun containers like in these sim
 
 ## How it works?
 
-Every Docker container is created from an image stored in the Docker hub repository. This images are called running a Dockerfile where you can further customize the image.
+Every Docker container is created from an image stored in the Docker hub repository. This images are called by running a Dockerfile where you can further customize the image. When the Dockerfile is absent locally, and docker is run the image will be automatically searched at the remote repository, such is the case for:
+`docker run -it ubuntu bash` where an interactive container with Ubuntu is created.
+
+When a Dockerfile is present in the local working directory, an image is created by using first `docker build` and then `docker run`.
+
+Read more documentation [here](https://docs.docker.com/engine/understanding-docker/) or just explore `docker --help`.
+
